@@ -1,0 +1,28 @@
+【アイキャッチ画像生成プロンプト】
+
+=== 日本語プロンプト ===
+無限に広がる幾何学的な図書館の内部、ボルヘスの「バベルの図書館」をイメージした、六角形の部屋が無限に続く迷宮のような空間。無数の書物が本棚に並び、遠近法で消失点に向かって無限に続く。幾何学的なパターンとデジタル的な要素が融合し、AI時代を象徴する光の粒子やデータストリームが漂う。神秘的で未来的な雰囲気、深いパースペクティブ、暖かい照明と冷たいデジタル光のコントラスト。高品質、詳細、ウェブ記事のアイキャッチ画像として最適。
+
+=== English Prompt (for DALL-E, Midjourney, etc.) ===
+An infinite geometric library interior inspired by Borges' "Library of Babel", hexagonal rooms extending infinitely in a labyrinthine space. Countless books line the shelves, creating a vanishing point perspective that stretches to infinity. Geometric patterns merge with digital elements, with light particles and data streams symbolizing the AI era floating through the space. Mysterious and futuristic atmosphere, deep perspective, contrast between warm lighting and cool digital light. High quality, detailed, perfect for web article featured image.
+
+=== 詳細なプロンプト（Midjourney用） ===
+infinite geometric library interior, Borges' Library of Babel, hexagonal rooms extending infinitely, labyrinthine architecture, countless books on shelves, vanishing point perspective, geometric patterns merging with digital elements, AI-era light particles and data streams, mysterious futuristic atmosphere, deep perspective, warm lighting contrasting with cool digital light, high quality, detailed, web article featured image, 16:9 aspect ratio, cinematic lighting, --ar 16:9 --v 6 --style raw
+
+=== 詳細なプロンプト（DALL-E用） ===
+A breathtaking view of an infinite geometric library inspired by Jorge Luis Borges' "Library of Babel". The scene shows hexagonal rooms extending infinitely into the distance, creating a mesmerizing vanishing point perspective. Countless books line the shelves in perfect geometric patterns. Digital elements like light particles and data streams float through the space, symbolizing the AI era. The atmosphere is mysterious and futuristic, with warm ambient lighting contrasting against cool digital blue and purple glows. The composition is perfect for a web article featured image, with deep perspective and cinematic quality. High detail, professional photography style.
+
+=== シンプル版プロンプト ===
+Infinite geometric library, hexagonal rooms, books extending to infinity, digital AI elements, mysterious futuristic atmosphere, deep perspective, web article featured image
+
+=== スタイル指定（追加オプション） ===
+- アートスタイル: サイバーパンク、コンセプチュアルアート、シュールリアリズム
+- カラーパレット: 深い青、紫、金色、白の組み合わせ
+- 構図: 16:9（横長）、中央に消失点
+- ムード: 神秘的、未来的、知的、壮大
+
+=== 推奨画像サイズ ===
+- WordPressアイキャッチ画像推奨サイズ: 1200 x 630 ピクセル
+- または: 1920 x 1080 ピクセル（16:9）
+
+
